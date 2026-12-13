@@ -1,0 +1,10 @@
+kafka-python-ng
+faker
+pyspark>=3.5.1,<3.6.0
+networkx
+xgboost
+scikit-learn
+pandas
+numpy
+streamlit
+pyvis
