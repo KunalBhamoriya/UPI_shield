@@ -1,0 +1,80 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 859.2 204" width="859.2" height="204" id="mefbbad__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#mefbbad__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775}</style>
+  <style data-mercat-style="theme-dark">#mefbbad__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f}</style>
+  <style data-mercat-style="type">#mefbbad__root .rect-pill,#mefbbad__root .stadium-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#mefbbad__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#mefbbad__root .arrow-line,#mefbbad__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}</style>
+  <style data-mercat-style="diagram">#mefbbad__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="mefbbad__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape inner" id="mefbbad__node__n0" data-role="step">
+      <rect x="202" y="15" width="166" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="285" y="25" class="m-label t-label label-text" text-anchor="middle">:BELONGS_TO_BRANCH</text>
+    </g>
+    <g class="m-node shape inner" id="mefbbad__node__n1" data-role="step">
+      <rect x="417.8" y="37" width="176.4" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="506" y="47" class="m-label t-label label-text" text-anchor="middle">:BankBranch {ifsc}</text>
+    </g>
+    <g class="m-node shape inner" id="mefbbad__node__n2" data-role="step">
+      <rect x="15" y="81" width="344.5" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="187.25" y="91" class="m-label t-label label-text" text-anchor="middle">:Account {upi_id, age, kyc, risk_score}</text>
+    </g>
+    <g class="m-node shape inner" id="mefbbad__node__n3" data-role="step">
+      <rect x="414.5" y="81" width="285" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="557" y="91" class="m-label t-label label-text" text-anchor="middle">:SENT_MONEY {txn_id, amount, ts}</text>
+    </g>
+    <g class="m-node shape inner" id="mefbbad__node__n4" data-role="step">
+      <rect x="745.8" y="81" width="98.4" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="795" y="91" class="m-label t-label label-text" text-anchor="middle">:Account</text>
+    </g>
+    <g class="m-node shape inner" id="mefbbad__node__n5" data-role="step">
+      <rect x="236" y="125" width="115" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="293.5" y="135" class="m-label t-label label-text" text-anchor="middle">:USED_DEVICE</text>
+    </g>
+    <g class="m-node shape inner" id="mefbbad__node__n6" data-role="step">
+      <rect x="418.15" y="125" width="184.2" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="510.25" y="135" class="m-label t-label label-text" text-anchor="middle">:Device {device_id}</text>
+    </g>
+    <g class="m-node shape inner" id="mefbbad__node__n7" data-role="step">
+      <rect x="235.3" y="169" width="82.4" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="276.5" y="179" class="m-label t-label label-text" text-anchor="middle">:USED_IP</text>
+    </g>
+    <g class="m-node shape inner" id="mefbbad__node__n8" data-role="step">
+      <rect x="419.2" y="169" width="207.6" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="523" y="179" class="m-label t-label label-text" text-anchor="middle">:IP {ip_address, city}</text>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__pt__n1__0" data-role="connector">
+      <line x1="178.75" y1="47" x2="416.45" y2="47" class="m-path arrow-line" marker-end="url(#mefbbad__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__n2__n3__0" data-role="connector">
+      <line x1="359.5" y1="91" x2="414.5" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__n3__n4__0" data-role="connector">
+      <line x1="699.5" y1="91" x2="744.45" y2="91" class="m-path arrow-line" marker-end="url(#mefbbad__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__pt__n5__0" data-role="connector">
+      <line x1="178.75" y1="135" x2="236" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__n5__n6__0" data-role="connector">
+      <line x1="351" y1="135" x2="416.8" y2="135" class="m-path arrow-line" marker-end="url(#mefbbad__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__pt__n7__0" data-role="connector">
+      <line x1="76.75" y1="179" x2="235.3" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__n7__n8__0" data-role="connector">
+      <line x1="317.7" y1="179" x2="417.85" y2="179" class="m-path arrow-line" marker-end="url(#mefbbad__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__n2__pt__0" data-role="connector">
+      <line x1="76.75" y1="101" x2="76.75" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__pt__n2__0" data-role="connector">
+      <line x1="178.75" y1="47" x2="178.75" y2="81" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mefbbad__edge__n2__pt__1" data-role="connector">
+      <line x1="178.75" y1="101" x2="178.75" y2="135" class="m-path bus-line"/>
+    </g>
+  </g>
+</svg>

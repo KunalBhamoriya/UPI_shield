@@ -23,6 +23,8 @@ upi-shield/
 
 run : docker compose up -d
 
+### step 3
+
 ## Crucial Performance Step: Create Neo4j Graph Constraints
 Once logged into http://localhost:7474, paste these 4 lines into the top query bar and click the Play (▶) button. Without unique constraints, Neo4j does slow full-table scans on every incoming Spark batch; with them, graph MERGE upserts run in <5 milliseconds:
 
@@ -31,6 +33,3 @@ CREATE CONSTRAINT device_id IF NOT EXISTS FOR (d:Device) REQUIRE d.device_id IS 
 CREATE CONSTRAINT ip_addr IF NOT EXISTS FOR (i:IP) REQUIRE i.ip_address IS UNIQUE;
 CREATE CONSTRAINT branch_ifsc IF NOT EXISTS FOR (b:BankBranch) REQUIRE b.ifsc IS UNIQUE;
 
-### Step 3: Install Python Dependencies (requirements.txt)
-
-### Step 4: Build the UPI + Mule Ring Simulator
