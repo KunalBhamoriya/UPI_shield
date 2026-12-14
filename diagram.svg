@@ -1,0 +1,229 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 793.2 600" width="793.2" height="600" id="m2804af__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m2804af__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#m2804af__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#m2804af__root .rect-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#m2804af__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#m2804af__root .arrow-line,#m2804af__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#m2804af__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#m2804af__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="m2804af__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape inner" id="m2804af__node__n0" data-role="step">
+      <rect x="348.5" y="103" width="217" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="457" y="113" class="m-label t-label label-text" text-anchor="middle">Member 1: Ingestion Lead</text>
+    </g>
+    <g class="m-node shape inner" id="m2804af__node__n1" data-role="step">
+      <rect x="348.5" y="169" width="361.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="529.25" y="179" class="m-label t-label label-text" text-anchor="middle">Member 2: Big Data &amp; Graph Streaming Lead</text>
+    </g>
+    <g class="m-node shape inner" id="m2804af__node__n2" data-role="step">
+      <rect x="348.5" y="257" width="370" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="533.5" y="267" class="m-label t-label label-text" text-anchor="middle">Member 3: Graph ML &amp; Cypher Detection Lead</text>
+    </g>
+    <g class="m-node shape inner" id="m2804af__node__n3" data-role="step">
+      <rect x="348.5" y="367" width="285" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="491" y="377" class="m-label t-label label-text" text-anchor="middle">Member 4: Lakehouse &amp; MLOps Lead</text>
+    </g>
+    <g class="m-node shape inner" id="m2804af__node__n4" data-role="step">
+      <rect x="348.5" y="455" width="310.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="503.75" y="465" class="m-label t-label label-text" text-anchor="middle">Member 4: Security Control Tower UI</text>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a1__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="36.25" y2="47" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a3__0" data-role="connector">
+      <line x1="19.25" y1="69" x2="36.25" y2="69" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a5__0" data-role="connector">
+      <line x1="19.25" y1="113" x2="36.25" y2="113" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a7__0" data-role="connector">
+      <line x1="53.25" y1="135" x2="70.25" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a9__0" data-role="connector">
+      <line x1="19.25" y1="179" x2="36.25" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a11__0" data-role="connector">
+      <line x1="53.25" y1="201" x2="70.25" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a13__0" data-role="connector">
+      <line x1="53.25" y1="223" x2="70.25" y2="223" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__a14__a15__0" data-role="connector">
+      <line x1="448.5" y1="223" x2="464.15" y2="223" class="m-path arrow-line" marker-end="url(#m2804af__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a16__0" data-role="connector">
+      <line x1="19.25" y1="267" x2="36.25" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a18__0" data-role="connector">
+      <line x1="53.25" y1="289" x2="70.25" y2="289" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a20__0" data-role="connector">
+      <line x1="53.25" y1="311" x2="70.25" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a22__0" data-role="connector">
+      <line x1="53.25" y1="333" x2="70.25" y2="333" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a24__0" data-role="connector">
+      <line x1="19.25" y1="377" x2="36.25" y2="377" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a26__0" data-role="connector">
+      <line x1="53.25" y1="399" x2="70.25" y2="399" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a28__0" data-role="connector">
+      <line x1="53.25" y1="421" x2="70.25" y2="421" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a30__0" data-role="connector">
+      <line x1="19.25" y1="465" x2="36.25" y2="465" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a32__0" data-role="connector">
+      <line x1="53.25" y1="487" x2="70.25" y2="487" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a34__0" data-role="connector">
+      <line x1="19.25" y1="531" x2="36.25" y2="531" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a36__0" data-role="connector">
+      <line x1="53.25" y1="553" x2="70.25" y2="553" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__a38__0" data-role="connector">
+      <line x1="53.25" y1="575" x2="70.25" y2="575" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__pt__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="19.25" y2="531" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__pt__1" data-role="connector">
+      <line x1="53.25" y1="201" x2="53.25" y2="223" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__pt__2" data-role="connector">
+      <line x1="53.25" y1="289" x2="53.25" y2="333" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__pt__3" data-role="connector">
+      <line x1="53.25" y1="399" x2="53.25" y2="421" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m2804af__edge__pt__pt__4" data-role="connector">
+      <line x1="53.25" y1="553" x2="53.25" y2="575" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a0" data-role="annotation">
+      <text x="15" y="25" class="m-label t-label annotation-text" text-anchor="start">upi-shield/</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a1" data-role="annotation">
+      <text x="49" y="47" class="m-label t-label annotation-text" text-anchor="start">docker-compose.yml</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a2" data-role="annotation">
+      <text x="329.5" y="47" class="m-label t-label annotation-text" text-anchor="start"># Kafka + Kafka-UI + Neo4j (on upi-shield-net)</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a3" data-role="annotation">
+      <text x="49" y="69" class="m-label t-label annotation-text" text-anchor="start">requirements.txt</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a4" data-role="annotation">
+      <text x="329.5" y="69" class="m-label t-label annotation-text" text-anchor="start"># Shared Python dependencies (including neo4j)</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a5" data-role="annotation">
+      <text x="49" y="113" class="m-label t-label annotation-text" text-anchor="start">1_data_generator/</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a6" data-role="annotation">
+      <text x="329.5" y="113" class="m-label t-label annotation-text" text-anchor="start">#</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a7" data-role="annotation">
+      <text x="83" y="135" class="m-label t-label annotation-text" text-anchor="start">upi_producer.py</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a8" data-role="annotation">
+      <text x="329.5" y="135" class="m-label t-label annotation-text" text-anchor="start"># 93% normal + 7% 4-pattern mule simulator (Done ✅)</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a9" data-role="annotation">
+      <text x="49" y="179" class="m-label t-label annotation-text" text-anchor="start">2_spark_streaming/</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a10" data-role="annotation">
+      <text x="329.5" y="179" class="m-label t-label annotation-text" text-anchor="start">#</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a11" data-role="annotation">
+      <text x="83" y="201" class="m-label t-label annotation-text" text-anchor="start">init_neo4j.py</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a12" data-role="annotation">
+      <text x="329.5" y="201" class="m-label t-label annotation-text" text-anchor="start"># Auto-creates Neo4j constraints &amp; indexes via Python</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a13" data-role="annotation">
+      <text x="83" y="223" class="m-label t-label annotation-text" text-anchor="start">stream_processor.py</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a14" data-role="annotation">
+      <text x="329.5" y="223" class="m-label t-label annotation-text" text-anchor="start"># Reads Kafka</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a15" data-role="annotation">
+      <text x="474" y="223" class="m-label t-label annotation-text" text-anchor="start">Upserts Neo4j + Writes Parquet + Alerts</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a16" data-role="annotation">
+      <text x="49" y="267" class="m-label t-label annotation-text" text-anchor="start">3_ml_model/</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a17" data-role="annotation">
+      <text x="329.5" y="267" class="m-label t-label annotation-text" text-anchor="start">#</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a18" data-role="annotation">
+      <text x="83" y="289" class="m-label t-label annotation-text" text-anchor="start">train_model.py</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a19" data-role="annotation">
+      <text x="329.5" y="289" class="m-label t-label annotation-text" text-anchor="start"># Generates training data &amp; trains XGBoost</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a20" data-role="annotation">
+      <text x="83" y="311" class="m-label t-label annotation-text" text-anchor="start">graph_detector.py</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a21" data-role="annotation">
+      <text x="329.5" y="311" class="m-label t-label annotation-text" text-anchor="start"># Runs Neo4j Cypher motif queries + XGBoost scoring</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a22" data-role="annotation">
+      <text x="83" y="333" class="m-label t-label annotation-text" text-anchor="start">xgb_mule_model.json</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a23" data-role="annotation">
+      <text x="329.5" y="333" class="m-label t-label annotation-text" text-anchor="start"># Saved model artifact (auto-generated)</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a24" data-role="annotation">
+      <text x="49" y="377" class="m-label t-label annotation-text" text-anchor="start">4_storage_airflow/</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a25" data-role="annotation">
+      <text x="329.5" y="377" class="m-label t-label annotation-text" text-anchor="start">#</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a26" data-role="annotation">
+      <text x="83" y="399" class="m-label t-label annotation-text" text-anchor="start">hive_tables.sql</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a27" data-role="annotation">
+      <text x="329.5" y="399" class="m-label t-label annotation-text" text-anchor="start"># External Hive DDL pointing to Parquet partitions</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a28" data-role="annotation">
+      <text x="83" y="421" class="m-label t-label annotation-text" text-anchor="start">retrain_dag.py</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a29" data-role="annotation">
+      <text x="329.5" y="421" class="m-label t-label annotation-text" text-anchor="start"># Nightly Airflow DAG to retrain model from Lakehouse</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a30" data-role="annotation">
+      <text x="49" y="465" class="m-label t-label annotation-text" text-anchor="start">5_dashboard/</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a31" data-role="annotation">
+      <text x="329.5" y="465" class="m-label t-label annotation-text" text-anchor="start">#</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a32" data-role="annotation">
+      <text x="83" y="487" class="m-label t-label annotation-text" text-anchor="start">app.py</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a33" data-role="annotation">
+      <text x="329.5" y="487" class="m-label t-label annotation-text" text-anchor="start"># Live Streamlit + PyVis 3-hop Neo4j Ring Visualizer</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a34" data-role="annotation">
+      <text x="49" y="531" class="m-label t-label annotation-text" text-anchor="start">data_lake/</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a35" data-role="annotation">
+      <text x="329.5" y="531" class="m-label t-label annotation-text" text-anchor="start"># Auto-created at runtime (add to .gitignore!)</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a36" data-role="annotation">
+      <text x="83" y="553" class="m-label t-label annotation-text" text-anchor="start">checkpoints/</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a37" data-role="annotation">
+      <text x="329.5" y="553" class="m-label t-label annotation-text" text-anchor="start"># PySpark fault-tolerance offsets</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a38" data-role="annotation">
+      <text x="83" y="575" class="m-label t-label annotation-text" text-anchor="start">transactions_parquet/</text>
+    </g>
+    <g class="m-node m-note" id="m2804af__note__a39" data-role="annotation">
+      <text x="329.5" y="575" class="m-label t-label annotation-text" text-anchor="start"># Partitioned by dt=YYYY-MM-DD/hr=HH/ for Hive</text>
+    </g>
+  </g>
+</svg>

@@ -1,4 +1,8 @@
 .venv
 .vscode
-Steps.md
 .env
+
+venv/
+__pycache__/
+data_lake/
+*.parquet
